@@ -6,13 +6,16 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 const app = express();
-const PORT = 3001;
+ const PORT = process.env.PORT || 3001;
 
 const BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
 
-app.use(cors({
-  origin: 'http://localhost:5173'
+ app.use(cors({
+  origin: [
+    'http://localhost:5173',
+    'https://tilzit.onrender.com'
+  ]
 }));
 
 app.use(express.json({ limit: '20kb' }));
