@@ -149,7 +149,7 @@ const submitOrder = async (event) => {
   setOrderMessage('');
 
   try {
-    const response = await fetch('http://localhost:3001/api/order', {
+    const response = await fetch('https://tilzit-api.onrender.com/api/order', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
