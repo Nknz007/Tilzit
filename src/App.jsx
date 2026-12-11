@@ -265,7 +265,7 @@ const submitOrder = async (event) => {
   {dishes
     .filter(dish => dish.category === activeCategory)
     .map((dish, index) => (
-      <article className="dish-card reveal" key={dish.name}>
+      <article className="dish-card" key={dish.name}>
         <div className="dish-image">
           <img src={dish.image} alt={dish.name} loading="lazy" />
           <span>{dish.tag}</span>
